@@ -85,6 +85,3 @@ Dados pessoais serão anonimizados. Amostras potencialmente maliciosas não ser�
 
 A utilização indevida da identidade de uma organização não implica, por si só, responsabilidade dessa organização pelo incidente.
 
-## 8. Sobre o autor
-
-Estudante de Ciência da Computação na FIAP, com interesse em segurança cibernética, Blue Team, operações SOC, investigação de ameaças e resposta a incidentes.
