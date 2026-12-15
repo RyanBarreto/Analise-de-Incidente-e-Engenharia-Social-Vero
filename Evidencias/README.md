@@ -1,6 +1,6 @@
 # Evidências digitais
 
-Capturas recortadas e anonimizadas. Os originais devem permanecer em armazenamento privado. Os relatos nas mensagens não equivalem a confirmação técnica de malware.
+Capturas recortadas e anonimizadas. Os originais devem permanecer em armazenamento privado.
 
 ## EV-001 — Contato inicial com dados pessoais e alegação de instabilidade
 
@@ -26,6 +26,6 @@ Capturas recortadas e anonimizadas. Os originais devem permanecer em armazenamen
 
 ![EV-006](WhatsApp/EV-006-encerramento.png)
 
-## EV-007 — Oferta de crédito no 99Pay; não comprova tentativa de contratação
+## EV-007 — Tentativa de empréstimo 99pay
 
-![EV-007](99Pay/EV-007-oferta-99pay.png)
+![EV-007](99Pay/EV-007-99pay.png)
