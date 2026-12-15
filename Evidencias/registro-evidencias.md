@@ -22,9 +22,8 @@ A pasta reúne a captura de tela do aplicativo 99Pay e deve ser interpretada em 
 
 Segundo o relato do responsável pelo caso, após a instalação do APK, os responsáveis pelo golpe possivelmente obtiveram acesso remoto ao celular e tentaram realizar uma operação financeira, que poderia envolver contratação de empréstimo e/ou transferência de dinheiro. Essa é uma informação relatada para a investigação e ainda precisa ser corroborada por registros específicos da operação.
 
-A captura atualmente catalogada como `EV-007-oferta-99pay.png` mostra a tela inicial do 99Pay com uma oferta de empréstimo de até R$ 4.840,00. Isoladamente, ela não demonstra que um empréstimo foi solicitado, aprovado ou contratado, nem comprova uma transferência. Por isso, a imagem funciona como evidência contextual relacionada ao relato, e não como comprovação da transação suspeita.
+A captura atualmente catalogada como `EV-007-99pay.png` mostra a tela inicial do 99Pay com uma oferta de empréstimo de até R$ 4.840,00. Isoladamente, ela não demonstra que um empréstimo foi solicitado, aprovado ou contratado, nem comprova uma transferência. Por isso, a imagem funciona como evidência contextual relacionada ao relato, e não como comprovação da transação suspeita.
 
-Para confirmar a tentativa financeira, seriam úteis capturas do histórico de transações, notificações do aplicativo, solicitação de empréstimo, comprovante ou mensagem de erro/cancelamento, sempre ocultando dados pessoais e financeiros antes de qualquer publicação.
 
 ## 3. Relação investigativa entre as pastas
 
@@ -50,7 +49,7 @@ Os hashes SHA-256 abaixo correspondem às cópias tratadas incluídas neste paco
 | EV-004 | [WhatsApp/EV-004-relato-instalacao.png](WhatsApp/EV-004-relato-instalacao.png) | Relato de instalação, alerta de malware e dificuldade de remoção | `dbfa977b4f06117e219d21655430ecc336888c6bcb6293b178d8102a34f64ce1` |
 | EV-005 | [WhatsApp/EV-005-justificativa.png](WhatsApp/EV-005-justificativa.png) | Justificativa de melhoria do sinal | `178efc73e7063aa35a91568348e4b3fe9b0ee90c3c6b915cfac2f03156384397` |
 | EV-006 | [WhatsApp/EV-006-encerramento.png](WhatsApp/EV-006-encerramento.png) | Encerramento e bloqueio do contato | `43ac52755b12e3b346dd8ac2178e45be016d21689620166c78cc59dbd5fb2458` |
-| EV-007 | [99Pay/EV-007-oferta-99pay.png](99Pay/EV-007-oferta-99pay.png) | Tela inicial com oferta de crédito; contexto do relato de possível tentativa financeira, sem comprovação da transação | `6e7dc3035f541257513d9f471b18ccc185d1aee3d95e6e09c33312ebef19f26e` |
+| EV-007 | [99Pay/EV-007-99pay.png](99Pay/EV-007-oferta-99pay.png) | Tela inicial com oferta de crédito; contexto do relato de possível tentativa financeira | `6e7dc3035f541257513d9f471b18ccc185d1aee3d95e6e09c33312ebef19f26e` |
 
 ## 5. Limitações atuais
 
